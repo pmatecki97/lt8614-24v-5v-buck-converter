@@ -1,0 +1,12 @@
+# LTspice temporary and simulation output files
+*.raw
+*.log
+*.fft
+*.op.raw
+*.net
+
+# KiCad backup and temporary files
+*-backups/
+*.bak
+*.lck
+fp-info-cache
